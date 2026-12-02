@@ -9,7 +9,7 @@ Off-calendar invitational tournaments with hidden invite requirements, prizes, a
 Rocket League stays open between matches and returns to the main menu instead of fully closing, so the next match starts faster.
 
 ### Match Skip
-Skip the rest of a match you are playing: simulates it from the current score and time left, and takes into consideration player ratings. Button is found in the Hub app after a match starts; right besides "Cancel Match". *Experimental and* ***best paired with "Keep Rocket League Open" or similar compatible mods.***
+Skip the rest of a match you are playing: simulates it from the current score and time left, and takes into consideration player ratings. Button is found in the Hub app after a match starts; right besides "Cancel Match". *Experimental.* ***Best paired with "Keep Rocket League Open" or similar compatible mods.***
 
 ### Quick Sim
 Adds \"Quick sim to date\" next to \"Sim to this date\" in the season's calendar: skips days and simulates everything in one go, after a warning. Recommended for simulating long periods of time without having to wait for every day to simulate, one at a time. **There is no way to stop it after confirming.**
