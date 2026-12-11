@@ -18,10 +18,10 @@ Adds \"Quick sim to date\" next to \"Sim to this date\" in the season's calendar
 Lets you play your Away matches on the orange side!
 
 ### Sketchy Offers
-Receive high-paying offers, and accept them... at the risk of getting your account compromised. Compatible with Filiphi's Modifier Social
+Receive high-paying offers, and accept them... at the risk of getting your account compromised. *Compatible with Filiphi's Modifier Social*
 
 ### Creators+
-Adds 28 real Rocket League content creators for Y and more interactions! Compatible with Filiphi's Modifier Social. Also adds Feer's showmatches with varying length depending on your settings!
+Adds 28 real Rocket League content creators for Y and more interactions! Also adds Feer's showmatches with varying length depending on your settings! *Compatible with Filiphi's Modifier Social.*
 
 # Installing
 Just download the `.zip` file on **Releases** and extract on \RLC Hub Addon Manager\addons (folder usually located in Documents, by default).
