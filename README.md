@@ -34,5 +34,6 @@ Just download the `.zip` file on **Releases** and extract on \RLC Hub Addon Mana
 # Known Issues
 - "Keep Rocket League Open" is not able to start training drills in Player Career mode.
 - "Match Skip" prompts twice; first through Windows dialogue and then in-hub. For the latter, press "Keep playing"; the result is still saved as expected (you can tell by the red warning below; depending on the simulation's result, it'll have changed accordingly).
+- Match Skip & Away Orange *might* clash (but shouldn't).
 
-#### Tested on the latest version of Rocket League, on versions `0.2.0-beta.35` and `0.2.0-beta.36` of RL Career Hub and `v1.1` of RLC Hub Addon Manager. Should not conflict with any other publicly available addon, unless said addon does something these addons do; in which case, mine are probably the redundant ones.
+#### Tested on the latest version of Rocket League, on version `0.2.0-beta.38` of RL Career Hub and `v1.3` of RLC Hub Addon Manager. Should not conflict with any other publicly available addon, unless said addon does something these addons do; in which case, mine are probably the redundant ones.
