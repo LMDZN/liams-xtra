@@ -6,7 +6,7 @@ Liam's little addons for RLC Hub Adddon Manager; for those QoL features that scr
 Off-calendar invitational tournaments with hidden invite requirements, prizes, and an accept/decline choice. Fully playable, watchable and simmable.
 
 ### Keep Rocket League Open
-Rocket League stays open between matches and returns to the main menu instead of fully closing, so the next match starts faster.
+A button in the SETUP tab; makes it so that Rocket League stays open between matches and returns to the main menu instead of fully closing, so the next match starts faster.
 
 ### Match Skip
 Skip the rest of a match you are playing: simulates it from the current score and time left, and takes into consideration player ratings. Button is found in the Hub app after a match starts; right besides "Cancel Match". *Experimental.* ***Best paired with "Keep Rocket League Open" or similar compatible mods.***
